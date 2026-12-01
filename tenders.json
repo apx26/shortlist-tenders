@@ -1,22 +1,9 @@
 {
- "updated": "2026-12-01T07:43:10.508Z",
+ "updated": "2026-12-01T23:54:39.652Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 39,
+ "count": 43,
  "tenders": [
-  {
-   "id": "099247-2026",
-   "title": "Services for Unaccompanied Asylum Seeking Children (UASC) in Highland",
-   "buyer": "The Highland Council",
-   "region": "Scotland",
-   "category": "care",
-   "value": 3600000,
-   "currency": "GBP",
-   "deadline": "2026-12-01T12:00:00Z",
-   "published": "2026-10-21T08:54:51+01:00",
-   "summary": "A holistic support service for Unaccompanied Asylum Seeking Children (UASC) referred through the National Transfer Scheme (NTS) and those arriving spontaneously within the Highland area. The initial contract length…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/099247-2026"
-  },
   {
    "id": "103212-2026",
    "title": "CWC26143 - Community Smoking Cessation Service",
@@ -434,6 +421,32 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/106256-2026"
   },
   {
+   "id": "113379-2026",
+   "title": "HH169-27-HB Provision of Advocacy Services for Adults with Drug and Alcohol use problems (A&B)",
+   "buyer": "NHS Highland",
+   "region": "Scotland",
+   "category": "community",
+   "value": 332000,
+   "currency": "GBP",
+   "deadline": "2027-01-08T12:00:00Z",
+   "published": "2026-12-01T10:31:58Z",
+   "summary": "NHS Highland, on behalf of the Argyll and Bute Alcohol and Drug Partnership (ADP), is seeking to commission an independent advocacy service for people affected by drug and alcohol use across Argyll and Bute. The…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113379-2026"
+  },
+  {
+   "id": "113408-2026",
+   "title": "Deprivation of Liberty Safeguards Mental Health Assessment Service",
+   "buyer": "Kent County Council",
+   "region": "South East",
+   "category": "care",
+   "value": 1095970,
+   "currency": "GBP",
+   "deadline": "2027-01-08T17:00:00Z",
+   "published": "2026-12-01T11:01:23Z",
+   "summary": "Kent County Council (KCC) are seeking to procure a Deprivation of Liberty Safeguards (DoLS) Mental Health Assessment Service. This opportunity seeks a supplier, who will work in conjunction with Kent DoLS Service, to…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113408-2026"
+  },
+  {
    "id": "110122-2026",
    "title": "SW Horizons Third Party Wastewater Transport Service",
    "buyer": "Scottish Water",
@@ -458,6 +471,45 @@
    "published": "2026-11-24T14:41:26Z",
    "summary": "North Ayrshire Council invites tenders for the provision of a Mental Health Wellbeing Recovery College and Peer Support Service.",
    "url": "https://www.find-tender.service.gov.uk/Notice/111244-2026"
+  },
+  {
+   "id": "113760-2026",
+   "title": "Wellbeing Services for Black & Minority Ethnic Women  who have Experienced Domestic Abuse",
+   "buyer": "The City of Edinburgh Council",
+   "region": "Scotland",
+   "category": "community",
+   "value": null,
+   "currency": "GBP",
+   "deadline": "2027-01-14T12:00:00Z",
+   "published": "2026-12-01T16:13:52Z",
+   "summary": "The City of Edinburgh Council (the Council) is seeking to be put a contract in place for the provision of Wellbeing Services for Black and Minority Ethnic Women who have Experienced Domestic Abuse, as the current…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113760-2026"
+  },
+  {
+   "id": "113301-2026",
+   "title": "Mental Health Community Rehabilitation Services",
+   "buyer": "SOMERSET NHS FOUNDATION TRUST",
+   "region": "South West",
+   "category": "care",
+   "value": null,
+   "currency": "GBP",
+   "deadline": "2027-01-15T10:00:00Z",
+   "published": "2026-12-01T09:04:07Z",
+   "summary": "Somerset NHS Foundation Trust is seeking to procure a Mental Health Community Rehabilitation Service to provide flexible, person-centred support for adults with moderate to severe mental health conditions across…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113301-2026"
+  },
+  {
+   "id": "113803-2026",
+   "title": "Treatment and Disposal of Garden Waste",
+   "buyer": "South Ayrshire Council",
+   "region": "Scotland",
+   "category": "cleaning",
+   "value": null,
+   "currency": "GBP",
+   "deadline": "2027-01-18T12:00:00Z",
+   "published": "2026-12-01T16:57:13Z",
+   "summary": "South Ayrshire Council (the Council) has a requirement for one (1) suitably experienced and competent Service Provider to provide treatment options for municipal garden waste (EWC Code 20 02 01) as outlined below.…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113803-2026"
   },
   {
    "id": "099557-2026",
