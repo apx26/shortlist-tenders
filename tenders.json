@@ -1,48 +1,9 @@
 {
- "updated": "2026-12-02T08:59:45.362Z",
+ "updated": "2026-12-02T14:26:31.402Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 43,
+ "count": 40,
  "tenders": [
-  {
-   "id": "103212-2026",
-   "title": "CWC26143 - Community Smoking Cessation Service",
-   "buyer": "Wolverhampton City Council",
-   "region": "West Midlands",
-   "category": "care",
-   "value": 2100000,
-   "currency": "GBP",
-   "deadline": "2026-12-02T12:00:00Z",
-   "published": "2026-10-30T13:19:09Z",
-   "summary": "This tender is being run as a Competitive Process under the Health Care Services (Provider Selection Regime) Regulations 2023. The community smoking cessation service will deliver evidence-based services for adult…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/103212-2026"
-  },
-  {
-   "id": "103830-2026",
-   "title": "Provision of Window Cleaning Services",
-   "buyer": "Fife Council",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 280000,
-   "currency": "GBP",
-   "deadline": "2026-12-02T12:00:00Z",
-   "published": "2026-11-02T15:11:00Z",
-   "summary": "Fife Council is seeking to establish a contract for the provision of the required goods and associated services, ensuring a reliable, cost-effective and high-quality solution that meets the Council’s operational…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/103830-2026"
-  },
-  {
-   "id": "103904-2026",
-   "title": "Local Employability Flexible Framework",
-   "buyer": "East Renfrewshire Council",
-   "region": "Scotland",
-   "category": "community",
-   "value": 3675000,
-   "currency": "GBP",
-   "deadline": "2026-12-02T12:00:00Z",
-   "published": "2026-11-02T16:36:10Z",
-   "summary": "East Renfrewshire Council is inviting tenders, from suitably qualified companies to support a wide range of employability programmes. This is a flexible framework that will be re-opened at least annually. The MASTER…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/103904-2026"
-  },
   {
    "id": "104358-2026",
    "title": "CAWT PEACEPLUS EASY Project: Early Intervention Support for Children, Young People and Families presenting with Neurodevelopmental Needs (SHSCT Area)",
