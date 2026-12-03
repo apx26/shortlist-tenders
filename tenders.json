@@ -1,22 +1,9 @@
 {
- "updated": "2026-12-03T13:22:16.249Z",
+ "updated": "2026-12-03T18:48:51.749Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 42,
+ "count": 43,
  "tenders": [
-  {
-   "id": "104358-2026",
-   "title": "CAWT PEACEPLUS EASY Project: Early Intervention Support for Children, Young People and Families presenting with Neurodevelopmental Needs (SHSCT Area)",
-   "buyer": "Regional Business Services Organisation, Procurement and Logistics Service",
-   "region": "Northern Ireland",
-   "category": "care",
-   "value": 653870,
-   "currency": "GBP",
-   "deadline": "2026-12-03T15:00:00Z",
-   "published": "2026-11-03T15:40:11Z",
-   "summary": "This is a project supported by PEACEPLUS, a programme managed by the Special EU Programmes Body (SEUPB). The CAWT PEACEPLUS Early Intervention Support Youth Hubs (EASY) project aims to establish new cross border…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/104358-2026"
-  },
   {
    "id": "103849-2026",
    "title": "Flexible Framework Agreement for the Provision of Alcohol and Drug Recovery Services and Supports in South and East Ayrshire",
@@ -406,6 +393,32 @@
    "published": "2026-12-01T11:01:23Z",
    "summary": "Kent County Council (KCC) are seeking to procure a Deprivation of Liberty Safeguards (DoLS) Mental Health Assessment Service. This opportunity seeks a supplier, who will work in conjunction with Kent DoLS Service, to…",
    "url": "https://www.find-tender.service.gov.uk/Notice/113408-2026"
+  },
+  {
+   "id": "114746-2026",
+   "title": "26099 Smoking Cessation for Fenland Homelessness",
+   "buyer": "Cambridgeshire County Council",
+   "region": "East of England",
+   "category": "care",
+   "value": 375000,
+   "currency": "GBP",
+   "deadline": "2027-01-11T12:00:00Z",
+   "published": "2026-12-03T14:53:49Z",
+   "summary": "The service aims to reduce smoking-related health inequalities amongst people experiencing homelessness and other socially excluded groups in Fenland by providing accessible, effective and targeted tobacco dependence…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114746-2026"
+  },
+  {
+   "id": "114820-2026",
+   "title": "26100 Smoking Cessation for those with Mental Health Challenges",
+   "buyer": "Cambridgeshire County Council",
+   "region": "East of England",
+   "category": "care",
+   "value": 390000,
+   "currency": "GBP",
+   "deadline": "2027-01-11T12:00:00Z",
+   "published": "2026-12-03T16:04:07Z",
+   "summary": "The existing specialist stop smoking service for people with mental health challenges was established to address smoking-related inequalities amongst people experiencing mental ill health, including people with…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114820-2026"
   },
   {
    "id": "110122-2026",
