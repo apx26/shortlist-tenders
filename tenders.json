@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T05:04:39.404Z",
+ "updated": "2026-12-03T13:22:16.249Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 40,
+ "count": 42,
  "tenders": [
   {
    "id": "104358-2026",
@@ -471,6 +471,32 @@
    "published": "2026-12-01T16:57:13Z",
    "summary": "South Ayrshire Council (the Council) has a requirement for one (1) suitably experienced and competent Service Provider to provide treatment options for municipal garden waste (EWC Code 20 02 01) as outlined below.…",
    "url": "https://www.find-tender.service.gov.uk/Notice/113803-2026"
+  },
+  {
+   "id": "114423-2026",
+   "title": "All Age Continuing Care Services (PSR Framework)",
+   "buyer": "COUNTESS OF CHESTER HOSPITAL NHS FOUNDATION TRUST",
+   "region": "North East",
+   "category": "care",
+   "value": 45000000,
+   "currency": "GBP",
+   "deadline": "2027-01-21T14:00:00Z",
+   "published": "2026-12-03T09:15:59Z",
+   "summary": "Description of Services: The NHS is facing a period of intense pressure to reduce backlogs in the delivery of All Age Continuing Care Assessments and Reviews. Integrated Care Boards (ICBs), and other similar…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114423-2026"
+  },
+  {
+   "id": "114434-2026",
+   "title": "Fostering & Continuing Care Services for Children and Young People",
+   "buyer": "West Dunbartonshire Council",
+   "region": "Scotland",
+   "category": "care",
+   "value": 25200000,
+   "currency": "GBP",
+   "deadline": "2027-02-25T12:00:00Z",
+   "published": "2026-12-03T09:33:33Z",
+   "summary": "West Dunbartonshire Council is committed to Keeping the Promise for children and young people and improving outcomes for those with care experience. The Council intends to establish a framework for Fostering and…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114434-2026"
   },
   {
    "id": "099557-2026",
