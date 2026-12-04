@@ -1,48 +1,9 @@
 {
- "updated": "2026-12-04T05:58:35.063Z",
+ "updated": "2026-12-04T19:42:37.090Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 43,
+ "count": 41,
  "tenders": [
-  {
-   "id": "103849-2026",
-   "title": "Flexible Framework Agreement for the Provision of Alcohol and Drug Recovery Services and Supports in South and East Ayrshire",
-   "buyer": "South Ayrshire Council",
-   "region": "Scotland",
-   "category": "care",
-   "value": 11825000,
-   "currency": "GBP",
-   "deadline": "2026-12-04T12:00:00Z",
-   "published": "2026-11-02T15:29:06Z",
-   "summary": "This procurement exercise is a collaboration between South Ayrshire Council and East Ayrshire Council on behalf of the South Ayrshire Alcohol and Drug Partnership (SAADP) and the East Ayrshire Alcohol and Drug…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/103849-2026"
-  },
-  {
-   "id": "106021-2026",
-   "title": "The Provision of a Mental Health Crisis Text Support Service on behalf of NHS Cheshire and Merseyside Integrated Care Board",
-   "buyer": "NHS CHESHIRE AND MERSEYSIDE INTEGRATED CARE BOARD",
-   "region": "North West",
-   "category": "care",
-   "value": 1400000,
-   "currency": "GBP",
-   "deadline": "2026-12-04T12:00:00Z",
-   "published": "2026-11-09T09:51:24Z",
-   "summary": "NHS Cheshire and Merseyside is seeking to engage with the market regarding the provision of an all-age, 24-hour, 7 days a week/ 365 days a year Mental Health Crisis Text Service across Cheshire and Merseyside. The…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/106021-2026"
-  },
-  {
-   "id": "107223-2026",
-   "title": "BHCC Adults Community Support and Supported Living Light Touch Dynamic Purchasing System (DPS) Admission Round 4",
-   "buyer": "Brighton and Hove City Council",
-   "region": "South East",
-   "category": "community",
-   "value": 240000000,
-   "currency": "GBP",
-   "deadline": "2026-12-04T12:00:00Z",
-   "published": "2026-11-11T15:17:56Z",
-   "summary": "Brighton and Hove City Council (BHCC) established a Light Touch Dynamic Purchasing System (DPS) for the supply of services in respect of Community Support and Supported Living for adults on 4th March 2024 for an…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/107223-2026"
-  },
   {
    "id": "105826-2026",
    "title": "26055 Child Weight Management",
@@ -497,6 +458,19 @@
    "published": "2026-12-03T09:15:59Z",
    "summary": "Description of Services: The NHS is facing a period of intense pressure to reduce backlogs in the delivery of All Age Continuing Care Assessments and Reviews. Integrated Care Boards (ICBs), and other similar…",
    "url": "https://www.find-tender.service.gov.uk/Notice/114423-2026"
+  },
+  {
+   "id": "115205-2026",
+   "title": "Security Guarding Services",
+   "buyer": "The Mersey Docks and Harbour Company",
+   "region": "North West",
+   "category": "security",
+   "value": null,
+   "currency": "GBP",
+   "deadline": "2027-01-22T10:30:00Z",
+   "published": "2026-12-04T14:30:52Z",
+   "summary": "Peel Ports Investments Limited are seeking to appoint one or more suitably qualified, experienced, and appropriately licensed service providers to deliver safe, compliant, reliable, and professional security guarding…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115205-2026"
   },
   {
    "id": "114434-2026",
