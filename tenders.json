@@ -1,22 +1,9 @@
 {
- "updated": "2026-12-06T23:20:57.559Z",
+ "updated": "2026-12-07T17:03:26.397Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 41,
+ "count": 40,
  "tenders": [
-  {
-   "id": "105826-2026",
-   "title": "26055 Child Weight Management",
-   "buyer": "Cambridgeshire County Council",
-   "region": "East of England",
-   "category": "care",
-   "value": 1640000,
-   "currency": "GBP",
-   "deadline": "2026-12-07T12:00:00Z",
-   "published": "2026-11-06T15:08:05Z",
-   "summary": "Since 2023, there has been a standalone, integrated Child Weight Management Service in Cambridgeshire, commissioned by Public Health. As the service is soon coming to an end, we intend to go out to procurement for a…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/105826-2026"
-  },
   {
    "id": "101028-2026",
    "title": "Calvay Housing Association - Landscape Maintenance 2027 - 2030",
