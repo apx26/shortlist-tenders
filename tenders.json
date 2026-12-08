@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T16:45:57.862Z",
+ "updated": "2026-12-08T22:23:18.878Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 40,
+ "count": 41,
  "tenders": [
   {
    "id": "106031-2026",
@@ -380,6 +380,19 @@
    "published": "2026-11-24T14:41:26Z",
    "summary": "North Ayrshire Council invites tenders for the provision of a Mental Health Wellbeing Recovery College and Peer Support Service.",
    "url": "https://www.find-tender.service.gov.uk/Notice/111244-2026"
+  },
+  {
+   "id": "116322-2026",
+   "title": "18/1395 Horticulture and Landscaping Supplies",
+   "buyer": "Moray Council",
+   "region": "Scotland",
+   "category": "cleaning",
+   "value": 350000,
+   "currency": "GBP",
+   "deadline": "2027-01-12T12:00:00Z",
+   "published": "2026-12-08T16:56:16Z",
+   "summary": "establishment of a framework agreement for the provision of horticulture and landscaping supplies.",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116322-2026"
   },
   {
    "id": "113760-2026",
