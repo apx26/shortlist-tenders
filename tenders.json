@@ -1,22 +1,9 @@
 {
- "updated": "2026-12-08T05:40:42.299Z",
+ "updated": "2026-12-08T16:45:57.862Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
  "count": 40,
  "tenders": [
-  {
-   "id": "101028-2026",
-   "title": "Calvay Housing Association - Landscape Maintenance 2027 - 2030",
-   "buyer": "Calvay Housing Association",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": null,
-   "currency": "GBP",
-   "deadline": "2026-12-08T12:00:00Z",
-   "published": "2026-10-26T13:37:36Z",
-   "summary": "3 Year Landscape Maintenance Services Contract for areas owned by Calvay Housing Association located in Barlanark, Glasgow.",
-   "url": "https://www.find-tender.service.gov.uk/Notice/101028-2026"
-  },
   {
    "id": "106031-2026",
    "title": "Provision of Grounds Maintenance and Winter Gritting Services",
@@ -406,6 +393,19 @@
    "published": "2026-12-01T16:13:52Z",
    "summary": "The City of Edinburgh Council (the Council) is seeking to be put a contract in place for the provision of Wellbeing Services for Black and Minority Ethnic Women who have Experienced Domestic Abuse, as the current…",
    "url": "https://www.find-tender.service.gov.uk/Notice/113760-2026"
+  },
+  {
+   "id": "116027-2026",
+   "title": "Healthier Minds Wellbeing Service",
+   "buyer": "East Renfrewshire Council",
+   "region": "Scotland",
+   "category": "care",
+   "value": 900000,
+   "currency": "GBP",
+   "deadline": "2027-01-14T12:00:00Z",
+   "published": "2026-12-08T11:55:54Z",
+   "summary": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service. East Renfrewshire Council,…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116027-2026"
   },
   {
    "id": "113301-2026",
