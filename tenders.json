@@ -1,48 +1,9 @@
 {
- "updated": "2026-12-09T02:37:07.530Z",
+ "updated": "2026-12-09T18:59:11.068Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
  "count": 41,
  "tenders": [
-  {
-   "id": "106031-2026",
-   "title": "Provision of Grounds Maintenance and Winter Gritting Services",
-   "buyer": "New College Lanarkshire",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 240000,
-   "currency": "GBP",
-   "deadline": "2026-12-09T12:00:00Z",
-   "published": "2026-11-09T09:59:28Z",
-   "summary": "Provision of Grounds Maintenance and Winter Gritting Services to New College Lanarkshire. This agreement is split into two lots: Lot 1 - Winter Gritting Services Lot 2 - Grounds Maintenance Services",
-   "url": "https://www.find-tender.service.gov.uk/Notice/106031-2026"
-  },
-  {
-   "id": "109313-2026",
-   "title": "Hanging Basket Watering Services",
-   "buyer": "Barnsley Metropolitan Borough Council",
-   "region": "Yorkshire and the Humber",
-   "category": "cleaning",
-   "value": 1,
-   "currency": "GBP",
-   "deadline": "2026-12-09T12:00:00Z",
-   "published": "2026-11-18T13:38:51Z",
-   "summary": "The Council & We Flourish is undertaking market engagement exercise to establish market interest and capacity for the provision of subcontracted hanging basket watering services. We Flourish is seeking potential…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/109313-2026"
-  },
-  {
-   "id": "107744-2026",
-   "title": "Provision - Senior GP Clinical Leadership to support delivery - East Kent Virtual Wards",
-   "buyer": "KENT COMMUNITY HEALTH NHS FOUNDATION TRUST",
-   "region": "South East",
-   "category": "care",
-   "value": 2100000,
-   "currency": "GBP",
-   "deadline": "2026-12-09T17:00:00Z",
-   "published": "2026-11-12T16:40:12Z",
-   "summary": "Kent Community Health NHS Foundation Trust (KCHFT) seeks to commission the provision of Senior GP Clinical Leadership to support the delivery of the East Kent Urgent Care services, including Urgent Community Response…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/107744-2026"
-  },
   {
    "id": "101073-2026",
    "title": "Early Learning & Childcare Provision Framework (New Applicants October 2026)",
@@ -421,6 +382,19 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/116027-2026"
   },
   {
+   "id": "116445-2026",
+   "title": "Healthier Minds Wellbeing Service",
+   "buyer": "East Renfrewshire Council",
+   "region": "Scotland",
+   "category": "care",
+   "value": 900000,
+   "currency": "GBP",
+   "deadline": "2027-01-14T12:00:00Z",
+   "published": "2026-12-09T10:28:19Z",
+   "summary": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service. East Renfrewshire Council,…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116445-2026"
+  },
+  {
    "id": "113301-2026",
    "title": "Mental Health Community Rehabilitation Services",
    "buyer": "SOMERSET NHS FOUNDATION TRUST",
@@ -434,6 +408,19 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/113301-2026"
   },
   {
+   "id": "116676-2026",
+   "title": "Stop Smoking Service",
+   "buyer": "London Borough of Ealing Council",
+   "region": "London",
+   "category": "care",
+   "value": 3625000,
+   "currency": "GBP",
+   "deadline": "2027-01-15T14:00:00Z",
+   "published": "2026-12-09T14:49:26Z",
+   "summary": "The Council is looking for a suitably qualified lead organisation to provide a Universal Stop Smoking Service and will support Ealing’s Tobacco Control Strategy. This will include stop smoking support, including…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116676-2026"
+  },
+  {
    "id": "113803-2026",
    "title": "Treatment and Disposal of Garden Waste",
    "buyer": "South Ayrshire Council",
@@ -445,6 +432,19 @@
    "published": "2026-12-01T16:57:13Z",
    "summary": "South Ayrshire Council (the Council) has a requirement for one (1) suitably experienced and competent Service Provider to provide treatment options for municipal garden waste (EWC Code 20 02 01) as outlined below.…",
    "url": "https://www.find-tender.service.gov.uk/Notice/113803-2026"
+  },
+  {
+   "id": "116721-2026",
+   "title": "DFS - Emma Caldwell Public Inquiry - Support and Counselling Service",
+   "buyer": "Scottish Government",
+   "region": "Scotland",
+   "category": "community",
+   "value": 275000,
+   "currency": "GBP",
+   "deadline": "2027-01-18T14:00:00Z",
+   "published": "2026-12-09T15:35:05Z",
+   "summary": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (“ECI” or the “Inquiry”). The Inquiry will take witness statements at an early…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116721-2026"
   },
   {
    "id": "114423-2026",
