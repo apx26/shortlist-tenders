@@ -1,35 +1,9 @@
 {
- "updated": "2026-12-11T08:31:47.906Z",
+ "updated": "2026-12-11T21:59:31.146Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 39,
+ "count": 37,
  "tenders": [
-  {
-   "id": "106517-2026",
-   "title": "Grounds Maintenance Services: 2027-2031",
-   "buyer": "Orkney Islands Council",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 2500000,
-   "currency": "GBP",
-   "deadline": "2026-12-11T12:00:00Z",
-   "published": "2026-11-10T10:04:01Z",
-   "summary": "To provide grounds maintenance services across the Orkney mainland, linked south isles and Hoy. This will include grass cutting, strimming, weed control, maintenance of planting including shrubs and small trees. Note…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/106517-2026"
-  },
-  {
-   "id": "109942-2026",
-   "title": "Flexible Framework for Early Learning and Childcare Services in North Lanarkshire 2027-2031",
-   "buyer": "North Lanarkshire Council",
-   "region": "Scotland",
-   "category": "care",
-   "value": 66776000,
-   "currency": "GBP",
-   "deadline": "2026-12-11T12:00:00Z",
-   "published": "2026-11-19T16:25:05Z",
-   "summary": "In accordance with The Public Contracts (Scotland) Regulations 2015, Regulation 74, North Lanarkshire Council intends to establish a Flexible Framework for the provision of funded Early Learning and Childcare (ELC)…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/109942-2026"
-  },
   {
    "id": "107683-2026",
    "title": "Year-round Welcome Centre",
