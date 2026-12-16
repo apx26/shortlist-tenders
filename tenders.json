@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T15:59:31.798Z",
+ "updated": "2026-12-16T20:16:16.841Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 35,
+ "count": 38,
  "tenders": [
   {
    "id": "107400-2026",
@@ -304,6 +304,32 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/116676-2026"
   },
   {
+   "id": "119483-2026",
+   "title": "Framework VCSOs/SMEs Contracts (re-opening PDPS) for NHS Essex ICB",
+   "buyer": "NHS Essex Integrated Care Board",
+   "region": "East of England",
+   "category": "care",
+   "value": 500000000,
+   "currency": "GBP",
+   "deadline": "2027-01-15T17:00:00Z",
+   "published": "2026-12-16T19:01:30Z",
+   "summary": "NHS Essex Integrated Care Board (herein referred to as the Authority) seeks suitably qualified Providers for the establishment of this Framework Agreement for the provision of Voluntary Sector and Specialist SME…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119483-2026"
+  },
+  {
+   "id": "119410-2026",
+   "title": "Provision of a Community Mental Health and Wellbeing Support for Children and Young People",
+   "buyer": "Falkirk Council",
+   "region": "Scotland",
+   "category": "community",
+   "value": 1432000,
+   "currency": "GBP",
+   "deadline": "2027-01-18T11:00:00Z",
+   "published": "2026-12-16T16:16:26Z",
+   "summary": "The Council seeks to commission flexible, responsive and consistently high quality services. Providers shall have the capability to work with children & young people with mental health and wellbeing needs between the…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119410-2026"
+  },
+  {
    "id": "113803-2026",
    "title": "Treatment and Disposal of Garden Waste",
    "buyer": "South Ayrshire Council",
@@ -393,6 +419,19 @@
    "published": "2026-12-14T16:51:58Z",
    "summary": "Grass cutting of open spaces and private gardens, hedge and shrub cut/prune and weed control",
    "url": "https://www.find-tender.service.gov.uk/Notice/118336-2026"
+  },
+  {
+   "id": "119417-2026",
+   "title": "Bulk Transfer of Waste to Waste Treatment Outlets",
+   "buyer": "The City of Edinburgh Council",
+   "region": "Scotland",
+   "category": "cleaning",
+   "value": null,
+   "currency": "GBP",
+   "deadline": "2027-01-26T15:00:00Z",
+   "published": "2026-12-16T16:19:45Z",
+   "summary": "The City of Edinburgh Council (CEC) is seeking to put in place a contract for the Haulage of two waste streams, Household Residual Waste (HRW) and Dry Mixed Recycling (DMR), to disposal outlets.",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119417-2026"
   },
   {
    "id": "114434-2026",
