@@ -1,61 +1,9 @@
 {
- "updated": "2026-12-16T08:03:39.243Z",
+ "updated": "2026-12-16T15:59:31.798Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 38,
+ "count": 35,
  "tenders": [
-  {
-   "id": "107250-2026",
-   "title": "Children’s Service - Seeking Children’s Views",
-   "buyer": "Scottish Government",
-   "region": "Scotland",
-   "category": "care",
-   "value": 520876,
-   "currency": "GBP",
-   "deadline": "2026-12-16T10:00:00Z",
-   "published": "2026-11-11T16:01:46Z",
-   "summary": "The Scottish Government is seeking a Service Provider to provide a demand led service to engage with children (aged 12-15) to seek their views to support them to exercise their rights under the Education (Additional…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/107250-2026"
-  },
-  {
-   "id": "108677-2026",
-   "title": "Landscape Maintenance and Common Close Cleaning Services Contract 2027-2029",
-   "buyer": "Southside Housing Association Ltd",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 1165000,
-   "currency": "GBP",
-   "deadline": "2026-12-16T12:00:00Z",
-   "published": "2026-11-16T17:11:56Z",
-   "summary": "The Contract will principally comprise landscape maintenance and common close cleaning services. The landscape maintenance services will mainly include litter picking, grass cutting, shrub bed, hedging and leaf…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/108677-2026"
-  },
-  {
-   "id": "109366-2026",
-   "title": "Provision of Security and physical guarding services",
-   "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
-   "region": "Scotland",
-   "category": "security",
-   "value": 765000,
-   "currency": "GBP",
-   "deadline": "2026-12-16T12:00:00Z",
-   "published": "2026-11-18T15:06:49Z",
-   "summary": "PSD Scotland are seeking to put in place a contract for the provision of security and physical guarding services.",
-   "url": "https://www.find-tender.service.gov.uk/Notice/109366-2026"
-  },
-  {
-   "id": "109367-2026",
-   "title": "Provision of Security and physical guarding services",
-   "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
-   "region": "Scotland",
-   "category": "security",
-   "value": 765000,
-   "currency": "GBP",
-   "deadline": "2026-12-16T12:00:00Z",
-   "published": "2026-11-18T15:07:35Z",
-   "summary": "PSD Scotland are seeking to put in place a contract for the provision of security and physical guarding services.",
-   "url": "https://www.find-tender.service.gov.uk/Notice/109367-2026"
-  },
   {
    "id": "107400-2026",
    "title": "NHSDG Estates & Property Grounds Maintenance",
@@ -380,6 +328,19 @@
    "published": "2026-12-09T15:35:05Z",
    "summary": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (“ECI” or the “Inquiry”). The Inquiry will take witness statements at an early…",
    "url": "https://www.find-tender.service.gov.uk/Notice/116721-2026"
+  },
+  {
+   "id": "119333-2026",
+   "title": "Provision of Window Cleaning, Reactive Cleaning & Associated Services (2026-30)",
+   "buyer": "University of Strathclyde",
+   "region": "Scotland",
+   "category": "cleaning",
+   "value": 1302282,
+   "currency": "GBP",
+   "deadline": "2027-01-20T12:00:00Z",
+   "published": "2026-12-16T15:19:51Z",
+   "summary": "This Contract Notice relates to a project to establish a Contract for the Provision of Window Cleaning, Reactive Cleaning & Associated Services (2026-30) (UOS-45472-2026).",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119333-2026"
   },
   {
    "id": "114423-2026",
