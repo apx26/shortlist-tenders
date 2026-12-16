@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T13:17:48.948Z",
+ "updated": "2026-12-16T01:14:33.643Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 37,
+ "count": 38,
  "tenders": [
   {
    "id": "107250-2026",
@@ -315,6 +315,19 @@
    "published": "2026-12-09T10:28:19Z",
    "summary": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service. East Renfrewshire Council,…",
    "url": "https://www.find-tender.service.gov.uk/Notice/116445-2026"
+  },
+  {
+   "id": "118868-2026",
+   "title": "Complex Occupational Therapy Framework",
+   "buyer": "Westminster City Council",
+   "region": "London",
+   "category": "care",
+   "value": 1801152,
+   "currency": "GBP",
+   "deadline": "2027-01-15",
+   "published": "2026-12-15T16:36:28Z",
+   "summary": "Westminster City Council is seeking to establish a multi-provider framework of suitably qualified and experienced Occupational Therapy (OT) providers to deliver complex OT assessments and interventions for adult…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118868-2026"
   },
   {
    "id": "113301-2026",
