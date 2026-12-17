@@ -1,35 +1,9 @@
 {
- "updated": "2026-12-17T11:42:17.656Z",
+ "updated": "2026-12-17T17:12:38.200Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
  "count": 38,
  "tenders": [
-  {
-   "id": "107400-2026",
-   "title": "NHSDG Estates & Property Grounds Maintenance",
-   "buyer": "Dumfries and Galloway Health Board",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 300000,
-   "currency": "GBP",
-   "deadline": "2026-12-17T12:00:00Z",
-   "published": "2026-11-12T09:45:17Z",
-   "summary": "The contract to be tendered by NHS Dumfries & Galloway (the “Authority) is for the direct provision of the estate wide grounds maintenance services. The works will be to the Estates open spaces, pathways, common…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/107400-2026"
-  },
-  {
-   "id": "107409-2026",
-   "title": "NHSDG Estates & Property Grounds Maintenance",
-   "buyer": "Dumfries and Galloway Health Board",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 300000,
-   "currency": "GBP",
-   "deadline": "2026-12-17T12:00:00Z",
-   "published": "2026-11-12T09:53:51Z",
-   "summary": "The contract to be tendered by NHS Dumfries & Galloway (the “Authority) is for the direct provision of the estate wide grounds maintenance services. The works will be to the Estates open spaces, pathways, common…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/107409-2026"
-  },
   {
    "id": "104096-2026",
    "title": "Treatment & Disposal of Residual Waste, Bulky Waste, Commercial & Demolition Waste & Street Cleansing Waste​",
@@ -226,6 +200,19 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/116322-2026"
   },
   {
+   "id": "119880-2026",
+   "title": "FCS0134 Cleaning Services- Benbecula",
+   "buyer": "Highlands and Islands Enterprise",
+   "region": "Scotland",
+   "category": "cleaning",
+   "value": 35000,
+   "currency": "GBP",
+   "deadline": "2027-01-13T12:00:00Z",
+   "published": "2026-12-17T15:08:16Z",
+   "summary": "Highlands and Islands Enterprise (HIE) requires a suitably qualified and experienced supplier to provide cleaning services at Kinloch House, Taigh Cheann a' Locha, Lionacleit, Isle of Benbecula, HS7 5PJ. The Services…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119880-2026"
+  },
+  {
    "id": "113760-2026",
    "title": "Wellbeing Services for Black & Minority Ethnic Women  who have Experienced Domestic Abuse",
    "buyer": "The City of Edinburgh Council",
@@ -289,6 +276,19 @@
    "published": "2026-12-01T09:04:07Z",
    "summary": "Somerset NHS Foundation Trust is seeking to procure a Mental Health Community Rehabilitation Service to provide flexible, person-centred support for adults with moderate to severe mental health conditions across…",
    "url": "https://www.find-tender.service.gov.uk/Notice/113301-2026"
+  },
+  {
+   "id": "119876-2026",
+   "title": "What Would It Take? Community Support for Children Affected by Disabilities",
+   "buyer": "West Dunbartonshire Council",
+   "region": "Scotland",
+   "category": "care",
+   "value": 700000,
+   "currency": "GBP",
+   "deadline": "2027-01-15T12:00:00Z",
+   "published": "2026-12-17T15:06:20Z",
+   "summary": "West Dunbartonshire Health and Social Care Partnership is seeking an experienced provider to deliver a flexible, community-based support service for children and young people affected by disabilities and their…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119876-2026"
   },
   {
    "id": "116676-2026",
