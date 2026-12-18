@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T11:21:46.057Z",
+ "updated": "2026-12-18T16:46:05.323Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 38,
+ "count": 41,
  "tenders": [
   {
    "id": "104096-2026",
@@ -432,6 +432,45 @@
    "published": "2026-12-16T16:19:45Z",
    "summary": "The City of Edinburgh Council (CEC) is seeking to put in place a contract for the Haulage of two waste streams, Household Residual Waste (HRW) and Dry Mixed Recycling (DMR), to disposal outlets.",
    "url": "https://www.find-tender.service.gov.uk/Notice/119417-2026"
+  },
+  {
+   "id": "120264-2026",
+   "title": "Housing Reactive Repair - Cleaning",
+   "buyer": "Aberdeenshire Council",
+   "region": "Scotland",
+   "category": "cleaning",
+   "value": 750000,
+   "currency": "GBP",
+   "deadline": "2027-01-29T10:30:00Z",
+   "published": "2026-12-18T12:06:51Z",
+   "summary": "To provide reactive cleaning services to council house accomodation throughout the Aberdeenshire region",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120264-2026"
+  },
+  {
+   "id": "120472-2026",
+   "title": "CT1867 Receipt and Processing of Wood and Laminates",
+   "buyer": "The City of Edinburgh Council",
+   "region": "Scotland",
+   "category": "cleaning",
+   "value": null,
+   "currency": "GBP",
+   "deadline": "2027-01-29T12:00:00Z",
+   "published": "2026-12-18T15:13:07Z",
+   "summary": "W&CS have an ongoing requirement for the receipt and processing of approximately 3300 tonnes of solid wood waste and 2700 tonnes of laminate/composite wood waste annually, collected at Household Waste Recycling…",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120472-2026"
+  },
+  {
+   "id": "120322-2026",
+   "title": "Decontamination Managed Services for BTHFT & LTHT",
+   "buyer": "Leeds Teaching Hospitals NHS Trust",
+   "region": "Yorkshire and the Humber",
+   "category": "cleaning",
+   "value": 349000000,
+   "currency": "GBP",
+   "deadline": "2027-02-15T12:00:00Z",
+   "published": "2026-12-18T13:00:11Z",
+   "summary": "Provision of Sterile Services for Reusable Medical Devices",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120322-2026"
   },
   {
    "id": "114434-2026",
