@@ -1,48 +1,9 @@
 {
- "updated": "2026-12-20T20:34:23.837Z",
+ "updated": "2026-12-21T13:01:15.750Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 41,
+ "count": 38,
  "tenders": [
-  {
-   "id": "104096-2026",
-   "title": "Treatment & Disposal of Residual Waste, Bulky Waste, Commercial & Demolition Waste & Street Cleansing Waste​",
-   "buyer": "Scottish Borders Council",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 25000000,
-   "currency": "GBP",
-   "deadline": "2026-12-21T12:00:00Z",
-   "published": "2026-11-03T11:01:10Z",
-   "summary": "Scottish Borders Council (the Council) is seeking Bidder responses to this Invitation to Tender (ITT) for the treatment of its Residual Waste The treatment of Contract Waste, split into the following waste streams:…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/104096-2026"
-  },
-  {
-   "id": "105109-2026",
-   "title": "Shropshire 0-25 Public Health Nursing Service (PHNS)",
-   "buyer": "Shropshire Council",
-   "region": "West Midlands",
-   "category": "care",
-   "value": 25296852,
-   "currency": "GBP",
-   "deadline": "2026-12-21T12:00:00Z",
-   "published": "2026-11-05T11:49:25Z",
-   "summary": "The Authority is seeking a provider to deliver an integrated 0-19 (up to 25 where appropriate) Healthy Child Programme, encompassing Health Visiting, School Nursing and Family Nurse Partnership services across…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/105109-2026"
-  },
-  {
-   "id": "110216-2026",
-   "title": "PS/26/172 - Kilmarnock Bus Station Cleaning",
-   "buyer": "East Ayrshire Council",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 200000,
-   "currency": "GBP",
-   "deadline": "2026-12-21T12:00:00Z",
-   "published": "2026-11-20T14:32:02Z",
-   "summary": "General cleaning of the Kilmarnock Bus Station, KA1 1JU. The areas covered by this contract are all public areas including the passenger concourse, access routes, waiting room, disabled toilet and Shopmobility Office.",
-   "url": "https://www.find-tender.service.gov.uk/Notice/110216-2026"
-  },
   {
    "id": "101395-2026",
    "title": "HAC6052 Integrated Adult Alcohol and Drug Prevention, Treatment and Recovery Service",
