@@ -1,22 +1,9 @@
 {
- "updated": "2026-12-28T14:21:43.437Z",
+ "updated": "2026-12-28T21:29:14.619Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 37,
+ "count": 36,
  "tenders": [
-  {
-   "id": "112984-2026",
-   "title": "Visitor and Events Catering Services",
-   "buyer": "Design Dundee Limited (V&A Dundee)",
-   "region": "Scotland",
-   "category": "cleaning",
-   "value": 6300000,
-   "currency": "GBP",
-   "deadline": "2026-12-28T17:00:00Z",
-   "published": "2026-11-30T11:57:16Z",
-   "summary": "V&A Dundee is seeking experienced, innovative and commercially capable catering partners to deliver distinctive visitor and events catering services that complement its role as Scotland’s design museum and as an…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/112984-2026"
-  },
   {
    "id": "093151-2026",
    "title": "HH108-27-HB Adult Social Care Commissioning Flexible Framework",
