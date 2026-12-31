@@ -1,22 +1,9 @@
 {
- "updated": "2026-12-30T22:46:08.478Z",
+ "updated": "2026-12-31T13:09:34.840Z",
  "source": "Find a Tender (UK Government)",
  "licence": "Open Government Licence v3.0",
- "count": 36,
+ "count": 35,
  "tenders": [
-  {
-   "id": "093151-2026",
-   "title": "HH108-27-HB Adult Social Care Commissioning Flexible Framework",
-   "buyer": "NHS Highland",
-   "region": "Scotland",
-   "category": "care",
-   "value": 2421000000,
-   "currency": "GBP",
-   "deadline": "2026-12-31T12:00:00Z",
-   "published": "2026-10-02T09:59:39+01:00",
-   "summary": "NHS Highland, acting as the Lead Agency for Integrated Health and Social Care for Adults on behalf of the Highland Health and Social Care Partnership (HHSCP), is reopening its established Flexible Framework Agreement…",
-   "url": "https://www.find-tender.service.gov.uk/Notice/093151-2026"
-  },
   {
    "id": "112445-2026",
    "title": "Pre Vocational and Vocational Training for People with Mental Health Needs",
